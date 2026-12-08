@@ -9,6 +9,7 @@ test('@Regression_add new employee', async ({page})=>{
         await obj.login();
         await obj.addNewEmployee();
         await obj.logout();
+        console.log("app executed")
 
     }
 })
